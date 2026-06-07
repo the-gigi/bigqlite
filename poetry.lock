@@ -2,14 +2,14 @@
 
 [[package]]
 name = "sh"
-version = "2.2.2"
+version = "2.2.5"
 description = "Python subprocess replacement"
 optional = false
 python-versions = "<4.0,>=3.8.1"
 groups = ["main"]
 files = [
-    {file = "sh-2.2.2-py3-none-any.whl", hash = "sha256:e0b15b4ae8ffcd399bc8ffddcbd770a43c7a70a24b16773fbb34c001ad5d52af"},
-    {file = "sh-2.2.2.tar.gz", hash = "sha256:653227a7c41a284ec5302173fbc044ee817c7bad5e6e4d8d55741b9aeb9eb65b"},
+    {file = "sh-2.2.5-py3-none-any.whl", hash = "sha256:8843c51f1c76f2f373b2ed0ee00a6642d0d64eded8edb79671db78bfdc521bea"},
+    {file = "sh-2.2.5.tar.gz", hash = "sha256:0fbd42f1e8b11663c4a5f7b14f9ce860eb7a7a17167fe022a66b1295de6e7396"},
 ]
 
 [metadata]
